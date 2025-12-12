@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  photopea:
+    build: .
+    container_name: photopea-offline
+    ports:
+      - "1002:8080"
+    restart: unless-stopped
+    environment:
+      - TZ=America/Sao_Paulo
